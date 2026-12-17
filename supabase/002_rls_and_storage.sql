@@ -189,9 +189,16 @@ values ('exports', 'exports', false)
 on conflict (id) do nothing;
 
 drop policy if exists "avatars_public_read" on storage.objects;
-create policy "avatars_public_read"
+drop policy if exists "avatars_owner_or_admin_select" on storage.objects;
+create policy "avatars_owner_or_admin_select"
   on storage.objects for select
-  using (bucket_id = 'avatars');
+  using (
+    bucket_id = 'avatars'
+    and (
+      public.is_admin_or_manager()
+      or (auth.uid() is not null and (storage.foldername(name))[1] = auth.uid()::text)
+    )
+  );
 
 drop policy if exists "avatars_user_upload" on storage.objects;
 create policy "avatars_user_upload"
