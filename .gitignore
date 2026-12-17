@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.expo/
+*.log
+Time_Tracker_Task*.md
+Cleaning_Plan_Task*.md
+
