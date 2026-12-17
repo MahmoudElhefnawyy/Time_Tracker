@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "OrderKing Time Tracker",
+    "slug": "orderking-time-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow access to upload your profile avatar."
+      }
+    },
+    "android": {
+      "permissions": [
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#4F46E5"
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
