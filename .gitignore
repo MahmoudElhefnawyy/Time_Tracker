@@ -4,6 +4,7 @@ dist/
 .env.local
 .expo/
 *.log
+*.tsbuildinfo
 Time_Tracker_Task*.md
 Cleaning_Plan_Task*.md
 
