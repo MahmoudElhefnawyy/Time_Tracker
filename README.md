@@ -28,7 +28,4 @@ Full-stack employee time tracking platform built with **Expo React Native**, **F
 | Admin / Manager | `admin@orderking.dev` | `Admin123!` |
 | Employee | `employee@orderking.dev` | `Employee123!` |
 
-## Video Deliverables
 
-- **Application Walkthrough (4–5 min, MP4)**: _Add link here before submitting_
-- **Strength Showcase — Dashboard (2–3 min, MP4)**: _Add link here before submitting_
